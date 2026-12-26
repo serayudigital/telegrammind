@@ -1,0 +1,209 @@
+{
+  "$comment": "Component weights for the seven TelegramMind scores. Every score is an estimate of quality against written criteria, NOT a prediction of views, growth or revenue.",
+  "version": "1.0.0",
+  "scores": {
+    "broadcast": {
+      "label": "Broadcast Score",
+      "weight": 0.18,
+      "ceiling_rule": "A first line that hides the promise caps broadcast at 40; subscribers decide in the notification preview.",
+      "components": {
+        "preview_line": {
+          "label": "PREVIEW LINE",
+          "weight": 0.35,
+          "basis": "The first line carries the change, finding or question, readable in a notification preview."
+        },
+        "one_idea": {
+          "label": "ONE IDEA",
+          "weight": 0.25,
+          "basis": "One idea per post; bundles become digests with a contents line."
+        },
+        "rhythm_fit": {
+          "label": "RHYTHM FIT",
+          "weight": 0.2,
+          "basis": "The post lands in a promised slot at a promised cadence."
+        },
+        "notification_discipline": {
+          "label": "NOTIFICATION DISCIPLINE",
+          "weight": 0.2,
+          "basis": "Silent by default; sound only for time-sensitive news, defended in the draft notes."
+        }
+      }
+    },
+    "structure": {
+      "label": "Structure Score",
+      "weight": 0.16,
+      "ceiling_rule": "Topics and rooms with no stated job cap structure at 50 until each has a one-line purpose.",
+      "components": {
+        "room_jobs": {
+          "label": "ROOM JOBS",
+          "weight": 0.35,
+          "basis": "Channel, group and every topic has one job a member can state."
+        },
+        "front_door": {
+          "label": "FRONT DOOR",
+          "weight": 0.25,
+          "basis": "The pinned message orients a newcomer in one screen: promise, first action, rules, map."
+        },
+        "findability": {
+          "label": "FINDABILITY",
+          "weight": 0.2,
+          "basis": "Answers and resources can be found again: pin index, topic guides, search-friendly titles."
+        },
+        "dead_weight": {
+          "label": "NO DEAD WEIGHT",
+          "weight": 0.2,
+          "basis": "Quiet topics, stale pins and unused bots are merged, archived or removed."
+        }
+      }
+    },
+    "participation": {
+      "label": "Participation Score",
+      "weight": 0.18,
+      "ceiling_rule": "Forward bait and mass-mention spam cap participation at 30 and fail validation.",
+      "components": {
+        "reply_ease": {
+          "label": "REPLY EASE",
+          "weight": 0.35,
+          "basis": "Replying is easier than lurking: specific prompt, copyable shape."
+        },
+        "ritual_strength": {
+          "label": "RITUAL STRENGTH",
+          "weight": 0.25,
+          "basis": "A recurring ritual on a promised cadence, hosted visibly."
+        },
+        "spotlight": {
+          "label": "MEMBER SPOTLIGHT",
+          "weight": 0.2,
+          "basis": "Members are featured and credited by name; admins are not the only voices."
+        },
+        "loop_closing": {
+          "label": "LOOP CLOSING",
+          "weight": 0.2,
+          "basis": "Poll results reported, feedback triaged in public, decisions explained where members can see."
+        }
+      }
+    },
+    "safety": {
+      "label": "Safety Score",
+      "weight": 0.16,
+      "ceiling_rule": "Scam patterns, undisclosed sponsorship or admins without two-step verification fail validation outright.",
+      "components": {
+        "rules_enforced": {
+          "label": "RULES ENFORCED",
+          "weight": 0.3,
+          "basis": "Rules listed are rules enforced, on a predictable ladder."
+        },
+        "scam_defence": {
+          "label": "SCAM DEFENCE",
+          "weight": 0.25,
+          "basis": "Members are warned about fake admins, clones and code requests, by name, in the pin."
+        },
+        "least_privilege": {
+          "label": "LEAST PRIVILEGE",
+          "weight": 0.25,
+          "basis": "Admins and bots hold only the permissions their job needs."
+        },
+        "incident_readiness": {
+          "label": "INCIDENT READINESS",
+          "weight": 0.2,
+          "basis": "A written incident script with named roles exists before it is needed."
+        }
+      }
+    },
+    "trust": {
+      "label": "Trust Score",
+      "weight": 0.12,
+      "ceiling_rule": "Stripped attribution or a silent edit after members acted caps trust at 35.",
+      "components": {
+        "attribution": {
+          "label": "ATTRIBUTION",
+          "weight": 0.3,
+          "basis": "Forwards keep their source; member work moves only with permission."
+        },
+        "disclosure": {
+          "label": "DISCLOSURE",
+          "weight": 0.3,
+          "basis": "Sponsored and affiliate content is disclosed inside the post, where a forward cannot strip it."
+        },
+        "promise_keeping": {
+          "label": "PROMISE KEEPING",
+          "weight": 0.2,
+          "basis": "Rhythm, poll follow-ups and schedule changes happen as announced, or are re-announced."
+        },
+        "own_numbers": {
+          "label": "OWN NUMBERS",
+          "weight": 0.2,
+          "basis": "Figures are the team's own counts or flagged; nothing is invented to sound credible."
+        }
+      }
+    },
+    "brand": {
+      "label": "Brand Score",
+      "weight": 0.1,
+      "ceiling_rule": "Undisclosed sponsored or affiliate content fails validation.",
+      "components": {
+        "voice": {
+          "label": "VOICE",
+          "weight": 0.35,
+          "basis": "Sounds like the people in voice.md, not a press release in a chat app."
+        },
+        "consistency": {
+          "label": "CONSISTENCY",
+          "weight": 0.25,
+          "basis": "Name, photo, description, pin and posts tell one story."
+        },
+        "recognizability": {
+          "label": "RECOGNIZABLE",
+          "weight": 0.2,
+          "basis": "A subscriber could name this channel from one forwarded post."
+        },
+        "restraint": {
+          "label": "RESTRAINT",
+          "weight": 0.2,
+          "basis": "Value first; the channel helps even when nothing is being sold."
+        }
+      }
+    },
+    "conversion": {
+      "label": "Conversion Score",
+      "weight": 0.1,
+      "ceiling_rule": "Paywalling the existing free rhythm caps conversion at 25.",
+      "components": {
+        "offer_clarity": {
+          "label": "OFFER CLARITY",
+          "weight": 0.35,
+          "basis": "What is offered, for whom, at what honest price or effort."
+        },
+        "free_line": {
+          "label": "FREE LINE",
+          "weight": 0.25,
+          "basis": "The free channel and group stay whole; paid is additional."
+        },
+        "path": {
+          "label": "PATH",
+          "weight": 0.2,
+          "basis": "One clear next step, no detours or dark patterns."
+        },
+        "support": {
+          "label": "SUPPORT",
+          "weight": 0.2,
+          "basis": "Support and cancellation paths are named and staffed by a reachable person."
+        }
+      }
+    }
+  },
+  "verdicts": {
+    "STRONG": {
+      "min": 80
+    },
+    "SOLID": {
+      "min": 65
+    },
+    "WORKABLE": {
+      "min": 50
+    },
+    "WEAK": {
+      "min": 0
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "$comment": "First lines for channel posts, polls and live sessions. The first line is read in a notification preview; it carries the promise.",
+  "families": [
+    {
+      "name": "change-first",
+      "shape": "The {thing} {changes} on {date}.",
+      "when": "Schedule and rule changes subscribers must act on.",
+      "trap": "Greeting first, news in paragraph three."
+    },
+    {
+      "name": "who-can-skip",
+      "shape": "For {subset}: {news}. Everyone else can skip this.",
+      "when": "Subset news in a broad channel.",
+      "trap": "Sound notification for subset news."
+    },
+    {
+      "name": "finding-first",
+      "shape": "{Concrete finding} - here is the table behind it.",
+      "when": "Lessons and digests with a real result to show.",
+      "trap": "A finding the post does not actually contain."
+    },
+    {
+      "name": "question-poll",
+      "shape": "{Specific question members can answer from experience}?",
+      "when": "Polls and discussion prompts.",
+      "trap": "Questions so broad voting feels like homework."
+    },
+    {
+      "name": "outcome-live",
+      "shape": "{Outcome} together: {session} on {date} at {time} {timezone}.",
+      "when": "Voice chats and live sessions.",
+      "trap": "Naming the format instead of the outcome."
+    },
+    {
+      "name": "honest-pause",
+      "shape": "{Rhythm item} pauses until {date}. Here is why, and what runs instead.",
+      "when": "Breaks and cancellations.",
+      "trap": "Silent cancellation subscribers discover alone."
+    }
+  ]
+}

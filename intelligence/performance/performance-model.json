@@ -1,0 +1,25 @@
+{
+  "$comment": "How to read channel and group numbers without inventing benchmarks. Compare the place to itself, name sample sizes, separate vanity from health.",
+  "principles": [
+    {
+      "name": "health-over-vanity",
+      "basis": "Comments, forwards and distinct participants are health; subscriber count is vanity."
+    },
+    {
+      "name": "own-baseline",
+      "basis": "This month against your last month beats any published benchmark for another niche."
+    },
+    {
+      "name": "rates-not-totals",
+      "basis": "Views and forwards per 1,000 subscribers compare post types fairly as the channel grows."
+    },
+    {
+      "name": "score-versus-outcome",
+      "basis": "Where drafts were scored, check whether higher scores actually helped, for you."
+    },
+    {
+      "name": "small-sample-honesty",
+      "basis": "Rates from tiny samples are listed as small, never ranked as winners."
+    }
+  ]
+}

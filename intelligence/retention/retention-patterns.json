@@ -1,0 +1,25 @@
+{
+  "$comment": "Why subscribers stay unmuted: rhythm kept, recognition, return reasons. Retention here means trust over weeks, not session length.",
+  "patterns": [
+    {
+      "name": "calendar-promise",
+      "basis": "Posts that land when promised build habit; erratic bursts teach subscribers to mute."
+    },
+    {
+      "name": "named-recognition",
+      "basis": "Members credited by name in digests and recaps return more reliably than members chased by mentions."
+    },
+    {
+      "name": "first-reply-speed",
+      "basis": "A newcomer's first message answered by a human is the strongest early belonging signal a team controls."
+    },
+    {
+      "name": "quiet-return",
+      "basis": "A good pin index and topic guides give members a reason to return without any notification."
+    },
+    {
+      "name": "loop-closing",
+      "basis": "Poll results reported and decisions explained teach members that participating changes things."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "telegrammind",
+  "description": "Telegram intelligence and agent skills for Claude: a brand-memory-backed orchestrator, seven-dimension scoring for broadcast, structure, participation and safety, channel rhythm, group topics, moderation, and a quality control pipeline that runs before anything ships.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Serayu Digital",
+    "url": "https://github.com/serayudigital"
+  },
+  "homepage": "https://github.com/serayudigital/telegrammind",
+  "repository": "https://github.com/serayudigital/telegrammind",
+  "license": "MIT",
+  "keywords": [
+    "telegram",
+    "channel",
+    "group",
+    "community",
+    "moderation",
+    "bots",
+    "scoring",
+    "brand",
+    "social",
+    "safety"
+  ]
+}

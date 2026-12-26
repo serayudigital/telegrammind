@@ -1,0 +1,25 @@
+{
+  "$comment": "Signals a team can observe by hand. Nothing here is scraped; every signal comes from material the user collected.",
+  "signals": [
+    {
+      "name": "repeated-question",
+      "basis": "The same question from distinct members signals a pin or index gap."
+    },
+    {
+      "name": "forwarded-post",
+      "basis": "A post forwarded beyond subscribers shows which single ideas travel; make more of that shape."
+    },
+    {
+      "name": "quiet-topic",
+      "basis": "A topic silent through a full activity cycle is a merge or archive candidate."
+    },
+    {
+      "name": "poll-that-splits",
+      "basis": "A near-even poll split marks a real disagreement worth a discussion or live session."
+    },
+    {
+      "name": "join-source-quality",
+      "basis": "Members who stay and speak per invite source say more than joins per source."
+    }
+  ]
+}

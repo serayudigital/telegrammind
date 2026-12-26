@@ -1,0 +1,25 @@
+{
+  "$comment": "Rubric for the public face audit in tg-profile. Judged by reading, marked REVIEWED.",
+  "checks": [
+    {
+      "name": "promise-in-description",
+      "basis": "Who it is for, what lands weekly, who should skip it, in that order."
+    },
+    {
+      "name": "sayable-username",
+      "basis": "Spelled once, said aloud, distinct from clones."
+    },
+    {
+      "name": "photo-at-avatar-size",
+      "basis": "Recognisable in the chat list, not only full screen."
+    },
+    {
+      "name": "proof-of-life",
+      "basis": "Recent posts show the promised rhythm being kept."
+    },
+    {
+      "name": "pin-matches-description",
+      "basis": "The front door repeats the same promise as the listing."
+    }
+  ]
+}

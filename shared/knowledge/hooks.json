@@ -1,0 +1,65 @@
+{
+  "$comment": "First-line shapes scored by tools/hookscore.py. Shapes, not scripts: fill with the real change, date and room.",
+  "families": [
+    {
+      "name": "change-first",
+      "markers": [
+        "moves to",
+        "changes",
+        "starts",
+        "ends",
+        "from monday",
+        "from friday"
+      ],
+      "note": "The change and its date in line one."
+    },
+    {
+      "name": "finding-first",
+      "markers": [
+        "we tested",
+        "we counted",
+        "the table",
+        "results",
+        "what changed"
+      ],
+      "note": "A concrete finding the post contains."
+    },
+    {
+      "name": "question",
+      "markers": [
+        "?"
+      ],
+      "note": "A question answerable from experience."
+    },
+    {
+      "name": "who-can-skip",
+      "markers": [
+        "for ",
+        "everyone else can skip",
+        "only if"
+      ],
+      "note": "Subset news labelled as subset news."
+    },
+    {
+      "name": "outcome-live",
+      "markers": [
+        "bring",
+        "leave with",
+        "clinic",
+        "live",
+        "voice chat"
+      ],
+      "note": "The outcome of showing up, named."
+    },
+    {
+      "name": "digest",
+      "markers": [
+        "digest",
+        "this week",
+        "roundup",
+        "index"
+      ],
+      "note": "A contents promise for a bundle post."
+    }
+  ]
+}

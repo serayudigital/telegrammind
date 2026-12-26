@@ -1,0 +1,25 @@
+{
+  "$comment": "Discovery text rules: channel and group name, username and description are the searchable surface. Specific beats big.",
+  "rules": [
+    {
+      "name": "promise-with-boundary",
+      "basis": "Description states who it is for, what lands weekly, and who should skip it."
+    },
+    {
+      "name": "member-words",
+      "basis": "Name and description use the words subscribers search, not internal project names."
+    },
+    {
+      "name": "proof-of-life",
+      "basis": "The description names one recurring thing that proves the place is alive."
+    },
+    {
+      "name": "sayable-username",
+      "basis": "The username can be said aloud, spelled once, and told apart from clones."
+    },
+    {
+      "name": "no-stuffing",
+      "basis": "Fewer, truer words beat a stuffed description that attracts the wrong subscribers."
+    }
+  ]
+}
